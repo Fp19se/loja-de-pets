@@ -21,7 +21,8 @@ img {
 p {
     text-align: center;
     font-size: 20px;
-    color: blue;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
 }
 
 footer {
